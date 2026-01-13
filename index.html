@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <h1>Poop’s Shelf 🤍</h1>
+      <p class="sub">let me get rid of that aftertaste darling</p>
+    </header>
+
+    <section class="scene">
+      <div class="wall">
+        <div class="shelf-shadow"></div>
+
+        <div class="shelf" aria-label="Shelf with toiletries">
+          <!-- Shampoo -->
+          <button class="item shampoo" data-item="Shampoo" aria-label="Shampoo bottle">
+            <span class="cap"></span>
+            <span class="label">shampoo</span>
+          </button>
+
+          <!-- Soap -->
+          <button class="item soap" data-item="Soap" aria-label="Soap bar">
+            <span class="label">soap</span>
+          </button>
+
+          <!-- Conditioner -->
+          <button class="item conditioner" data-item="Conditioner" aria-label="Conditioner bottle">
+            <span class="cap"></span>
+            <span class="label">conditioner</span>
+          </button>
+
+          <!-- Mouthwash (the star) -->
+          <button class="item mouthwash" data-item="Mouthwash" aria-label="Pink mouthwash bottle">
+            <span class="cap"></span>
+            <span class="label big">THE BEST<br/>MOUTHWASH<br/>BOTTLE EVER  (POOPSTERINEE)</span>
+            <span class="shine"></span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="popup" id="popup" aria-live="polite" aria-hidden="true">
+      <div class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+        <h2 id="popupTitle">👀</h2>
+        <p id="popupText">…</p>
+        <div class="popup-actions">
+          <button id="closePopup" class="close-btn">YIPPEE 🤍</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

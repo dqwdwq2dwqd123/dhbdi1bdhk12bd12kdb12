@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>what da</title>
+  <style>
+    :root{
+      --bg1:#ffe6f0;
+      --bg2:#ffd1e6;
+      --card:#fff7fb;
+      --text:#4a2a3a;
+      --pink:#ff7bbf;
+      --pink2:#ff9fd3;
+      --shadow: 0 10px 30px rgba(74,42,58,0.15);
+      --round: 22px;
+      --font: ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(circle at 20% 10%, #fff, transparent 40%),
+        radial-gradient(circle at 80% 0%, #fff, transparent 45%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px 14px;
+    }
+
+    .wrap{
+      width:min(880px, 96vw);
+      display:grid;
+      gap:16px;
+    }
+
+    .top{
+      background:rgba(255,255,255,0.6);
+      border:1px solid rgba(255,255,255,0.75);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+      padding:18px 18px 14px;
+      text-align:center;
+      backdrop-filter: blur(10px);
+    }
+
+    h1{
+      margin:0;
+      font-size: clamp(1.4rem, 3.6vw, 2.3rem);
+      letter-spacing:0.2px;
+    }
+
+    .sub{
+      margin:8px 0 0;
+      opacity:0.85;
+    }
+
+    .card{
+      background: var(--card);
+      border:1px solid rgba(255,255,255,0.75);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+      padding:18px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .progress{
+      height:10px;
+      background: rgba(255,123,191,0.18);
+      border-radius:999px;
+      overflow:hidden;
+      border:1px solid rgba(255,123,191,0.22);
+      margin: 0 0 14px;
+    }
+    .bar{
+      height:100%;
+      width:0%;
+      background: linear-gradient(90deg, var(--pink), var(--pink2));
+      border-radius:999px;
+      transition: width 320ms ease;
+    }
+
+    .message{
+      display:none;
+      margin:0;
+      padding:14px 14px;
+      border-radius:22px;
+      background: rgba(255, 210, 232, 0.35);
+      border: 1px solid rgba(255, 159, 211, 0.35);
+      line-height:1.5;
+      font-size: 1.05rem;
+      white-space: pre-wrap;
+    }
+    .message.show{
+      display:block;
+      animation: pop 260ms ease-out;
+    }
+
+    @keyframes pop{
+      from{ transform: translateY(6px); opacity:0; }
+      to{ transform: translateY(0); opacity:1; }
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+      justify-content:center;
+      margin-top:14px;
+      flex-wrap:wrap;
+    }
+
+    button{
+      border:none;
+      cursor:pointer;
+      font-weight:800;
+      padding:12px 16px;
+      border-radius:999px;
+      background: linear-gradient(180deg, #fff, #ffe0f0);
+      border: 1px solid rgba(255,123,191,0.35);
+      box-shadow: 0 10px 20px rgba(74,42,58,0.12);
+      transition: transform 160ms ease, opacity 160ms ease;
+    }
+    button:hover{ transform: translateY(-2px); }
+    button:disabled{ opacity:0.55; cursor:not-allowed; transform:none; }
+
+    .tiny{
+      text-align:center;
+      opacity:0.75;
+      margin: 10px 0 0;
+      font-size: 0.95rem;
+    }
+
+    .hearts{
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      opacity:0.45;
+      background:
+        radial-gradient(circle at 15% 25%, rgba(255,123,191,0.25), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(255,159,211,0.25), transparent 45%),
+        radial-gradient(circle at 70% 80%, rgba(255,123,191,0.18), transparent 45%);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1>YOU MADE ITTTT 🤍🤍🤍</h1>
+      <p class="sub">press next and watch the magic happen darling</p>
+    </header>
+
+    <section class="card">
+      <div class="hearts" aria-hidden="true"></div>
+
+      <div class="progress" aria-label="reveal progress">
+        <div class="bar" id="bar"></div>
+      </div>
+
+      <p class="message show" id="m0">HEY DARLINGGG, WE GOT THE MOUTHWASHHH, darling this aftertaste is gonna go, that Poopsterine Mouthwash will COOOK </p>
+      <p class="message" id="m1">I just want you to know darling, that you're my favourite person, and there isn't a thing I wouldn't do for you darling. Thank you for allowing me the chance to be let back in poop, I love being your bestest bestest friend darling.</p>
+      <p class="message" id="m2">You know what they say poop, God loves a trier, and darling THATS MEEE, for you poop I would walk to the ends of the earth, darling you're the best thing to ever happen to me and the way I have acted these last two days has NOT been cool, and darling it ENDS here, I am going to try my hardest poop, because that is what I am darling, a trier, your trier, 🤍</p>
+      <p class="message" id="m3">Darling thank you for being so forgiving, thank you for being so open-minded, for communicating with me even when I am a loser farty mc fart face, I will right my wrongs poop, and this is step one of mi plan, correcting and getting rid of this nasty aftertaste, </p>
+      <p class="message" id="m4">I love you so so so so so so much darling, ANDD I CANT WAIT TO SPEND THE REST OF OUR LIVES TOGETHERR, and grow together, and learn together, and develop together as people, darling it is me and you till the very end, nothing will ever come between us, for as long as there is blood pumping around my cvr system darling, there will always be someone who is by your side. 🤍🤍 <br><br>Thank you for being you darling 🤍🤍</p>
+
+      <div class="actions">
+        <button id="prevBtn" disabled>back</button>
+        <button id="nextBtn">next</button>
+      </div>
+
+      <p class="tiny" id="counter">1 / 5</p>
+    </section>
+  </div>
+
+  <script>
+    const messages = [
+      document.getElementById("m0"),
+      document.getElementById("m1"),
+      document.getElementById("m2"),
+      document.getElementById("m3"),
+      document.getElementById("m4")
+    ];
+
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const counter = document.getElementById("counter");
+    const bar = document.getElementById("bar");
+
+    let idx = 0;
+
+    function updateUI(){
+      messages.forEach((m, i) => m.classList.toggle("show", i === idx));
+      prevBtn.disabled = idx === 0;
+      nextBtn.textContent = idx === messages.length - 1 ? "done 🤍" : "next";
+      counter.textContent = `${idx + 1} / ${messages.length}`;
+      bar.style.width = `${((idx + 1) / messages.length) * 100}%`;
+    }
+
+    prevBtn.addEventListener("click", () => {
+      if (idx > 0) idx--;
+      updateUI();
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (idx < messages.length - 1) {
+        idx++;
+        updateUI();
+      }
+    });
+
+    updateUI();
+  </script>
+</body>
+</html>
